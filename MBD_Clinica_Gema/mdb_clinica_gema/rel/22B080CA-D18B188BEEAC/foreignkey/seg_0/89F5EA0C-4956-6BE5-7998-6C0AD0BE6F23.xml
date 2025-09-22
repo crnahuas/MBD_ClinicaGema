@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="89F5EA0C-4956-6BE5-7998-6C0AD0BE6F23" containerWithKeyObject="05F8FC3B-F325-CD53-2717-01275C3E1152" localFKIndex="BC7BB3DE-E743-6B79-7680-040E678A8A7C" name="PAGO_TARJETA_PAGO_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:07 UTC</createdTime>
+<generatorID>997B42DD-E6E4-37E1-A3B7-F70F039241D5</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<referredTableLongName>PAGO</referredTableLongName>
+<arc>11794C96-667B-AB08-B791-4C5CC0EBFF6D</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>9D90137B-FDA1-8D76-2396-636DB8EAB48C</referredTableID>
+<keyObject>AA26A3FD-88B1-62C9-631A-F0BB4A85D50C</keyObject>
+<referredKeyID>AA26A3FD-88B1-62C9-631A-F0BB4A85D50C</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_pago</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.InheritanceRelation" name="pago_transferencia" directorySegmentName="seg_0" id="CE8880CC-928B-DEB6-9DA7-F1BD2AD8D468">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:03:53 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<engineerTo>
+<item key="22B080CA-D25B-670B-FAEB-D18B188BEEAC" value="true"/>
+</engineerTo>
+<arc>2E752172-0988-1438-1038-A8A8E3563BFF</arc>
+<identifying>false</identifying>
+<nameOnSource>Super Type</nameOnSource>
+<nameOnTarget>Sub Type</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceEntity>A066BC95-C3A3-0811-5207-569D20669D83</sourceEntity>
+<targetEntity>C20595F6-37D0-CC7E-FF18-75512ED1B431</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,164 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7092D09D-FB1B-668E-6023-C6C97062D917" name="PACIENTE">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>17C8A031-1227-BC4A-2E95-13BBAFA7325A</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut_paciente" id="5C7AF0F3-9A67-96A7-1239-D49D55E2826A">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>CE3C2C8F-125C-DE44-65DA-F66000D1E9BA</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>11 CHAR</dataTypeSize>
+<ownDataTypeParameters>11 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dv_paciente" id="FAA115EC-6B20-F333-37EF-3FC32DDE4102">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>D2C7FBFC-CA58-BC83-3037-4C036356DD31</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1 CHAR</dataTypeSize>
+<ownDataTypeParameters>1 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="primer_nombre" id="4A1A8A27-0CAC-5000-E124-43CCEA846307">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>01FDD438-53D9-FFB9-70DF-08F8612222C6</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="segundo_nombre" id="D9F7D1E4-B3AC-84AC-4719-61CBC05B69C2">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>479CD703-9C86-E812-3784-F50E928B52D1</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="primer_apellido" id="9327E63F-BEBC-045F-1283-7A3E6675EC17">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>D58902C8-942B-19F9-1EC0-ACA837510AE3</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="segundo_apellido" id="94BB8FFA-7E8C-603A-AD4A-760836DAF95C">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>07963B12-9F0A-B6C4-A29F-057AA7D67696</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ciudad" id="C15B6B40-684F-62BD-9DDE-F6C42012DD32">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>9E9D0FEE-B62D-A896-BE99-7E2965CF4B1E</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono" id="CCA8BE1B-F5E5-BA39-683F-6D6D09080C0D">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>062712DD-499C-2E79-BD09-550562A7D722</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_nacimiento" id="A5336A70-5E17-1B7E-FE81-7C22DD770359">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>62C2ECED-1733-36C7-9CCE-DD7E8D1A997E</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COMUNA_id_comuna" id="11F76C5F-BFDC-C6D3-39F7-153985356A93">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>BDE2975F-9A5C-C912-A2DD-42616865B14F</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EF20160B-F9F2-B9AA-CBF3-F923034C36B7" referredColumn="D3F35D27-4137-B110-0607-185CB9539A06"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FEF48494-88B8-55F8-0D4B-A2D93FAA55DF" name="PACIENTE_PK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>39F4855B-88B7-BED6-39E3-561BD3083574</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5C7AF0F3-9A67-96A7-1239-D49D55E2826A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F8AF1ED3-E950-92E7-55EE-97E9FE6900C6" name="PACIENTE_COMUNA_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:07 UTC</createdTime>
+<generatorID>0549CB18-B966-35B5-7493-FF3F548DEFCC</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="11F76C5F-BFDC-C6D3-39F7-153985356A93"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,50 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AE896AFF-90B7-457A-B7E4-7D1538B28827" name="VIA_ADMINISTRACION">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>2DDA3642-B82D-2E85-C977-0504D01B7350</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_via" id="CD7BCB8E-C41E-27E2-0133-32B339AAEDFF">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>7AFCDDF4-D689-2526-E3D1-F99DA2022B05</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_via" id="4C0C679C-691C-C83C-E534-62022C82B6AC">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>3EE2D676-872D-C786-8584-5517DCA25298</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 CHAR</dataTypeSize>
+<ownDataTypeParameters>40 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B3C33E45-72CF-7694-E3E4-256F74295103" name="VIA_ADMINISTRACION_PK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>35E9D076-1DCD-CB7E-59A6-43BA25067D4F</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CD7BCB8E-C41E-27E2-0133-32B339AAEDFF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

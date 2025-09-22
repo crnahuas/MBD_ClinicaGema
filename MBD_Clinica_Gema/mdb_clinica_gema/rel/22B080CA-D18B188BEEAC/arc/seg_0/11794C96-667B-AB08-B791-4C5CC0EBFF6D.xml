@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="11794C96-667B-AB08-B791-4C5CC0EBFF6D" name="Arc_6">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:07 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>9D90137B-FDA1-8D76-2396-636DB8EAB48C</table>
+<fkeys>
+<fkeyID>17D753E7-6435-EAF8-20A9-931E62726C1F</fkeyID>
+<fkeyID>89F5EA0C-4956-6BE5-7998-6C0AD0BE6F23</fkeyID>
+<fkeyID>BAD8381F-05A4-E7EC-786B-19C572AA5FBE</fkeyID>
+</fkeys>
+</FKArc>

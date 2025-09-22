@@ -1,0 +1,130 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="13D23259-AEA9-6417-BC7A-F99FEE1AAADA" name="ITEM_RECETA">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-20 00:06:27 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<engineerTo>
+<item key="22B080CA-D25B-670B-FAEB-D18B188BEEAC" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod_receta" id="D6FBF873-AE2B-B6D1-B199-D1763744E3E3">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-20 00:06:39 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<engineerTo>
+<item key="22B080CA-D25B-670B-FAEB-D18B188BEEAC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_medicamento" id="495DA00D-A07B-7764-6974-D62AB70C663D">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-20 00:06:50 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<engineerTo>
+<item key="22B080CA-D25B-670B-FAEB-D18B188BEEAC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="unidades_por_paciente" id="48872BB5-4055-0BA1-167D-39BABED9F4C4">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-20 00:07:31 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<engineerTo>
+<item key="22B080CA-D25B-670B-FAEB-D18B188BEEAC" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dosis_texto" id="312D9389-8A4E-B31D-CD50-2EE885AA9063">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-20 00:07:58 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<engineerTo>
+<item key="22B080CA-D25B-670B-FAEB-D18B188BEEAC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dias_tratamiento" id="A6A3EB59-0E14-53DA-8F46-5847B6E1D208">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-20 00:08:13 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<engineerTo>
+<item key="22B080CA-D25B-670B-FAEB-D18B188BEEAC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_medicamento1" id="F5C29DE1-80AC-0311-71D2-B69C4AB2BC86">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-20 21:42:43 UTC</createdTime>
+<generatorID>2AB37F35-5C6D-63B3-9055-62F4254A9BC5</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<engineerTo>
+<item key="22B080CA-D25B-670B-FAEB-D18B188BEEAC" value="true"/>
+</engineerTo>
+<referedAttribute>864951B3-A2C8-F500-812A-7A303AB902F3</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_receta1" id="5F03BF30-7054-831F-6BAF-A2C7A28ADE94">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-20 21:51:51 UTC</createdTime>
+<generatorID>4D116DF4-0778-580E-8CB2-49F2FAB1322C</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<engineerTo>
+<item key="22B080CA-D25B-670B-FAEB-D18B188BEEAC" value="true"/>
+</engineerTo>
+<referedAttribute>B63E295F-9813-FF6E-38A6-D189FC6D40BA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="898020B4-8672-750B-1205-D36C742195D9" name="ITEM_RECETA PK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-20 00:06:50 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<engineerTo>
+<item key="22B080CA-D25B-670B-FAEB-D18B188BEEAC" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>D6FBF873-AE2B-B6D1-B199-D1763744E3E3</attributeRef>
+<attributeRef>495DA00D-A07B-7764-6974-D62AB70C663D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

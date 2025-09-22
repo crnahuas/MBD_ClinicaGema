@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_9" directorySegmentName="seg_0" id="C5DFFC10-1B82-5013-22E2-3DF97C19CF78">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-20 21:53:47 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<engineerTo>
+<item key="22B080CA-D25B-670B-FAEB-D18B188BEEAC" value="true"/>
+</engineerTo>
+<sourcePk>42236587-ABAF-AB50-3FC0-DFEA9A93FA14</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>012D2ED7-5D18-00AE-21EA-34EFDDC7AA30</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A066BC95-C3A3-0811-5207-569D20669D83</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

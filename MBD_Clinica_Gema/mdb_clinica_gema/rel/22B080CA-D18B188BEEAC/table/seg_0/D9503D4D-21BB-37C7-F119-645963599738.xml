@@ -1,0 +1,101 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D9503D4D-21BB-37C7-F119-645963599738" name="PAGO_EFECTIVO">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>02BA8977-F4A4-8914-B1B4-A908822BBC76</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_pago" id="4B26BAF4-D0F7-F406-5968-F41EF4C4A4EE">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>E19E5DD4-02EB-62BC-BA48-F001D27CA46F</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BAD8381F-05A4-E7EC-786B-19C572AA5FBE" referredColumn="46B86C9D-FFCC-0C34-66B8-AA17C81CBE1A"/>
+</associations>
+</Column>
+<Column name="id_pago2" id="E71C7E28-E4C5-6758-B5B7-5131414DCDF4">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>4D7D0DE6-634B-3837-FC18-015CF7539D6F</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="monto_entregado" id="79C0D280-F476-A95F-1558-55CEBBA419E1">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>7A2E1B45-0533-EC73-3722-B4E016E4C963</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="vuelto" id="451BAE4F-914A-2CC1-3866-648444A6B4FE">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>5637E9EC-5BCC-EAAC-F536-B6694E986AFA</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="99B8E670-A16E-7FB4-3EBD-6C8B5635CD38" name="PAGO_EFECTIVO_PK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>657D7C7C-9EEF-53CE-EB88-6C4DD32D2181</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4B26BAF4-D0F7-F406-5968-F41EF4C4A4EE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="67802690-954C-9381-61E1-83CE2070FAE7" name="PAGO_EFECTIVO_PKv1">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>0EC46B34-B968-C1F7-6C83-9EDF9942025A</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E71C7E28-E4C5-6758-B5B7-5131414DCDF4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="ACFAEE43-7BD4-A72A-E98E-97947C6233DD" name="PAGO_EFECTIVO_PAGO_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:07 UTC</createdTime>
+<generatorID>6F0BD134-96FC-8043-BA1A-F0B4202FA824</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4B26BAF4-D0F7-F406-5968-F41EF4C4A4EE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

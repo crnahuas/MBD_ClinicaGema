@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.InheritanceRelation" name="pago_efectivo" directorySegmentName="seg_0" id="6F0BD134-96FC-8043-BA1A-F0B4202FA824">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:04:09 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<engineerTo>
+<item key="22B080CA-D25B-670B-FAEB-D18B188BEEAC" value="true"/>
+</engineerTo>
+<arc>2E752172-0988-1438-1038-A8A8E3563BFF</arc>
+<identifying>false</identifying>
+<nameOnSource>Super Type</nameOnSource>
+<nameOnTarget>Sub Type</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceEntity>A066BC95-C3A3-0811-5207-569D20669D83</sourceEntity>
+<targetEntity>02BA8977-F4A4-8914-B1B4-A908822BBC76</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

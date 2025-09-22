@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="192CF59F-6E38-3F5C-3C1E-B34D2D9F44BD">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-19 20:42:19 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>

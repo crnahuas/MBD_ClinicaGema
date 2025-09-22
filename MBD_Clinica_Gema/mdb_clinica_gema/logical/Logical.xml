@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="B97A9A76-C901-A7FB-19C7-933A3A185896" mainViewID="A504993F-4B0C-3D61-C0E1-1C4CF084F4FB">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-19 20:42:19 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

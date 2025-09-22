@@ -1,0 +1,209 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="23C66CD3-0225-6B04-B91C-F5A811559E7C" name="RECETA">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>012D2ED7-5D18-00AE-21EA-34EFDDC7AA30</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_receta" id="1C4D1236-70EB-CDAD-3F10-255B1C83EACE">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>B63E295F-9813-FF6E-38A6-D189FC6D40BA</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="observaciones" id="198FE2CD-E214-1C39-21A6-AC03E8316F40">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>1FDAE918-5016-1FBA-D88E-F3E450696D3A</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250 CHAR</dataTypeSize>
+<ownDataTypeParameters>250 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_emision" id="9EC01BB0-401B-C515-9F1A-A4EE293D0003">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>5712671F-F8B3-D763-8E73-0A15A3E60132</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_vencimiento" id="1F278138-0A82-4C6C-861E-64F917C29905">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>0968FC7B-F799-CCE8-7239-1D288819735D</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DIAGNOSTICO_cod_diagnostico" id="8F8A6399-6595-F2ED-E377-C608C98272F5">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>C7152B6E-A112-3871-4E85-0DA6F72FFED2</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="277F96EF-A9F3-6E1D-0124-A17A6D5F187F" referredColumn="AF0B6B29-1F0F-E9C0-66C4-6FB7C43D7523"/>
+</associations>
+</Column>
+<Column name="TIPO_RECETA_id_tipo_receta" id="688DD646-93D3-BD4C-4E52-51210950F4C1">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>72BF45FE-9F51-D4A4-3FD3-F99F60377266</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DAD309FC-273C-D373-849B-0073618BF13C" referredColumn="08D795B5-8BF5-5751-0018-3E40A3563B82"/>
+</associations>
+</Column>
+<Column name="DIGITADOR_rut_digitador" id="3250F8E7-C14E-F8D9-C781-DA1D38283AB8">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>3F4B012F-B99F-AFBF-B7B7-5E90AF1F9921</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>11</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="075063AB-BDAC-5B13-D8CD-D6D04AFBE387" referredColumn="FDC4A5E6-D7FE-B619-82B3-B5B1F7D4C00A"/>
+</associations>
+</Column>
+<Column name="MEDICO_rut_medico" id="9EE20F0A-D691-42E7-A9CD-5E8620880F00">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>01B46BA9-D134-0CEE-E752-2ED505AE4E1B</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>11</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FF1F60DE-7137-88E9-B777-5C061D391103" referredColumn="3FDF2FAE-CD8E-F9CE-7A5B-6226D1E87E20"/>
+</associations>
+</Column>
+<Column name="PACIENTE_rut_paciente" id="80EBB2D3-D976-87E1-EC55-8E9A087897C1">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>55AD1717-FEA5-0229-D942-1E5A6325C292</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>11 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A0FA1BAC-FDA2-5126-293C-A661CD0F6BCD" referredColumn="5C7AF0F3-9A67-96A7-1239-D49D55E2826A"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="09B498FB-8E65-76DA-8FDF-41D3D88F6D75" name="RECETA_PK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:06 UTC</createdTime>
+<generatorID>42236587-ABAF-AB50-3FC0-DFEA9A93FA14</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1C4D1236-70EB-CDAD-3F10-255B1C83EACE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="80E2D884-A959-5A6F-2E0E-085EA0BD94D4" name="RECETA_MEDICO_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:07 UTC</createdTime>
+<generatorID>2B1FD7C5-6A1E-3E18-3E92-D39C9C0CEACE</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9EE20F0A-D691-42E7-A9CD-5E8620880F00"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="325B4DAD-A299-A37C-14B7-A3AC4B61001E" name="RECETA_PACIENTE_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:07 UTC</createdTime>
+<generatorID>CAF06038-4D7B-925A-D466-BB3F200E8EC7</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="80EBB2D3-D976-87E1-EC55-8E9A087897C1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CD8162E5-8F18-8642-DB17-F74D7FD2ECF7" name="RECETA_DIAGNOSTICO_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:07 UTC</createdTime>
+<generatorID>40D24178-3F28-BCD1-43F6-5CA7EA7E5F93</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8F8A6399-6595-F2ED-E377-C608C98272F5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="078F7037-198B-3572-58DF-4A0FF6847B02" name="RECETA_TIPO_RECETA_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:07 UTC</createdTime>
+<generatorID>8E2F75B0-767A-77A3-0D46-280F1D697A9C</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="688DD646-93D3-BD4C-4E52-51210950F4C1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C0E16A54-D45A-8C4F-3630-2A5F304B68E5" name="RECETA_DIGITADOR_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:07 UTC</createdTime>
+<generatorID>8BC2C966-E997-A0A4-5D7A-F9B3FEA6C972</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3250F8E7-C14E-F8D9-C781-DA1D38283AB8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

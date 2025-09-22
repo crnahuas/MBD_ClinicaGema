@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="DAD309FC-273C-D373-849B-0073618BF13C" containerWithKeyObject="23C66CD3-0225-6B04-B91C-F5A811559E7C" localFKIndex="078F7037-198B-3572-58DF-4A0FF6847B02" name="RECETA_TIPO_RECETA_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:07 UTC</createdTime>
+<generatorID>8E2F75B0-767A-77A3-0D46-280F1D697A9C</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<referredTableLongName>TIPO_RECETA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>D668BD1C-E5E2-358C-599C-0FFCECDAFE9F</referredTableID>
+<keyObject>47D2B41C-58C3-72CA-0B84-57423AB452F9</keyObject>
+<referredKeyID>47D2B41C-58C3-72CA-0B84-57423AB452F9</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_tipo_receta</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

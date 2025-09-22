@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="075063AB-BDAC-5B13-D8CD-D6D04AFBE387" containerWithKeyObject="23C66CD3-0225-6B04-B91C-F5A811559E7C" localFKIndex="C0E16A54-D45A-8C4F-3630-2A5F304B68E5" name="RECETA_DIGITADOR_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:12:07 UTC</createdTime>
+<generatorID>8BC2C966-E997-A0A4-5D7A-F9B3FEA6C972</generatorID>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<referredTableLongName>DIGITADOR</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F837389E-BAF5-9D8A-279F-808A9C600253</referredTableID>
+<keyObject>972FFCE7-C4B3-E090-DA3E-55BBF4991668</keyObject>
+<referredKeyID>972FFCE7-C4B3-E090-DA3E-55BBF4991668</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>rut_digitador</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

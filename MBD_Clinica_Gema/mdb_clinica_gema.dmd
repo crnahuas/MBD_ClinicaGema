@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="mdb_clinica_gema" id="6924CEAC-F50A-4185-A519-FF1D749B0390" version="3.5">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-19 20:42:19 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>6924CEAC-F50A-4185-A519-FF1D749B0390</designId>
+</OSDM_Design>

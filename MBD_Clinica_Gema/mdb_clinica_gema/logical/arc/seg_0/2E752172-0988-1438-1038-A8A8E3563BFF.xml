@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Arc class="oracle.dbtools.crest.model.design.logical.Arc" directorySegmentName="seg_0" id="2E752172-0988-1438-1038-A8A8E3563BFF" name="Arc_6">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-22 03:04:40 UTC</createdTime>
+<ownerDesignName>mdb_clinica_gema</ownerDesignName>
+<engineerTo>
+<item key="22B080CA-D25B-670B-FAEB-D18B188BEEAC" value="true"/>
+</engineerTo>
+<entity>A066BC95-C3A3-0811-5207-569D20669D83</entity>
+<relations>
+<relationID>CE8880CC-928B-DEB6-9DA7-F1BD2AD8D468</relationID>
+<relationID>997B42DD-E6E4-37E1-A3B7-F70F039241D5</relationID>
+<relationID>6F0BD134-96FC-8043-BA1A-F0B4202FA824</relationID>
+</relations>
+</Arc>
